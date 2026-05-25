@@ -1,4 +1,4 @@
-# SUSI: (S)emi-structured pr(U)ning via (S)ubset sampl(I)ng
+# RoI: Reservoir of Importance
 
 ## Usage
 Example bash scripts are placed under the [examples](examples/) directory.
