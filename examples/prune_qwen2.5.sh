@@ -30,7 +30,6 @@ accelerate launch \
     --dataset_text_field text \
     --max_length 4096 \
     --report_to tensorboard \
-    --run_name susi \
     --packing true \
     --logging_steps 1 \
     --max_steps 2000 \

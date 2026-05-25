@@ -3,8 +3,8 @@ from trl import SFTConfig, SFTTrainer, TrlParser
 from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from datasets import load_dataset
 
-from susi import NAME_TO_NM_MAKER
-from susi.callbacks import AnnealingCallback
+from roi import NAME_TO_NM_MAKER
+from roi.callbacks import AnnealingCallback
 
 
 @dataclass
