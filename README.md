@@ -1,4 +1,4 @@
-# RoI: Reservoir of Importance
+# Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling
 
 ## Usage
 Example bash scripts are placed under the [examples](examples/) directory.
