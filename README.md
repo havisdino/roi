@@ -1,5 +1,7 @@
 # Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling
 
+🔗  [EMNLP 2026 Paper](http://arxiv.org/abs/2608.23048)
+
 ## Usage
 Example bash scripts are placed under the [examples](examples/) directory.
 
